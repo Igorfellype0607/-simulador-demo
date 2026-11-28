@@ -1,0 +1,8 @@
+{
+  "name": "Banco Demo",
+  "short_name": "Banco Demo",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#8200ff",
+  "theme_color": "#8200ff"
+}
